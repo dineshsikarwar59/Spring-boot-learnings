@@ -47,7 +47,26 @@ It helps developers build standalone, production-ready applications quickly.
 
 **[⬆ Back to Top](#table-of-contents)**
 
-### 3. Explain Spring Boot Auto Configuration.
+### 3. How does Spring Boot works?
+
+**Answers:**
+
+Spring Boot automatically configures your application based on the dependencies you have added to the project by using annotation. The entry point of the spring boot application is the class that contains **@SpringBootApplication** annotation and the main method.
+Spring Boot automatically scans all the components included in the project by using **@ComponentScan** annotation.
+
+### 3.What does the @SpringBootApplication annotation do internally?
+
+**Answers:**
+
+The **@SpringBootApplication** annotation is equivalent to using **@Configuration**, **@EnableAutoConfiguration**, and **@ComponentScan** with their default attributes. Spring Boot enables the developer to use a single annotation instead of using multiple. But, as we know, Spring provided loosely coupled features that we can use for each annotation as per our project needs.
+
+### 5.What is the purpose of using @ComponentScan in the class files
+
+**Answers**
+
+Spring Boot application scans all the beans and package declarations when the application initializes. You need to add the **@ComponentScan** annotation for your class file to scan your components added to your project.
+
+### 4. Explain Spring Boot Auto Configuration.
 
 **Answer:**
 
@@ -180,6 +199,12 @@ Spring provides different bean scopes to control the lifecycle of beans:
 **Interview Answer (Short)**
 
 PUT is used to fully update a resource and replaces the entire object, while PATCH is used for partial updates where only specific fields are modified. PUT requires the full request body, whereas PATCH only needs the fields that need to be updated.
+
+## 14. How does Spring Boot support asynchronous processing?
+
+**Answers:**
+
+Spring Boot supports asynchronous processing using the **@Async** annotation. To enable it, you need to add **@EnableAsync** in a configuration class. Methods annotated with @Async run in a separate thread pool. The **@Async** annotation in Spring Boot is used to execute methods asynchronously, meaning the caller does not wait for the method to finish and the task runs in a separate thread. We can define @EnableAsync on configuration class or spring boot main class.
 
 ## 14. What is @Transactional?
 
