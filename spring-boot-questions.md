@@ -409,6 +409,13 @@ In application.properties:
      spring.profiles.active=dev
 ```
 
+## 23.What is the purpose of @EnableScheduling in Spring Boot?
+
+**Answers:**
+
+The **@EnableScheduling** annotation is used in Spring Boot to enable support for scheduled tasks. It allows methods to be executed at fixed intervals or with custom schedules by using the **@Scheduled** annotation on methods.
+
+
 ## 23. What is Spring Security?
 
 **Answer:** 
